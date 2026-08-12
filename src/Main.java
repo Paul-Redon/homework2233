@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
 
         byte dogs = 28;
-        System.out.println("Собак " + dogs + " шт");
+        System.out.println("Собакк " + dogs + " шт");
         short cockroaches = 119;
         System.out.println("Тараканов " +  cockroaches + " шт");
         int needles = 11999;
